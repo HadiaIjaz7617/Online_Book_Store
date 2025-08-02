@@ -1,0 +1,13 @@
+.back-arrow-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #6b21a8; /* Optional: Purple */
+  margin: 15px;
+  transition: color 0.3s ease;
+}
+
+.back-arrow-btn:hover {
+  color: #4c1d95;
+}

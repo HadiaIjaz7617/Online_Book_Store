@@ -1,0 +1,53 @@
+/* src/style/ServicesPage.css */
+
+.services-container {
+  background: linear-gradient(to right, #f7f0ff, #efe0ff);
+  padding: 3rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #5c3d7a;
+  min-height: 100vh;
+}
+
+.services-heading {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 2.5rem;
+  color: #6a47a8;
+  text-shadow: 1px 1px 2px #e3d4f7;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(150, 120, 200, 0.2);
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  color: #b08dcc;
+  margin-bottom: 1rem;
+}
+
+.service-title {
+  font-size: 1.4rem;
+  color: #543b75;
+  margin-bottom: 0.5rem;
+}
+
+.service-description {
+  font-size: 1rem;
+  color: #6a5a84;
+}

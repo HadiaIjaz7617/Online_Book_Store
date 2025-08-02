@@ -1,0 +1,47 @@
+.features-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+}
+
+.feature-box-horizontal {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 300px;
+}
+
+.icon-container {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  color: #8b5cf6;
+  flex-shrink: 0;
+}
+
+.icon-container:hover {
+  transform: translateY(-3px);
+  transition: 0.2s ease-in-out;
+}
+
+.feature-text-side h4 {
+  font-size: 15px;
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.feature-text-side p {
+  font-size: 12px;
+  color: #666;
+  margin: 3px 0 0;
+}

@@ -1,0 +1,39 @@
+.opening-container {
+  height: 100vh;
+  background: linear-gradient(to right, #2d2e36, #1e1f25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.book-door {
+  width: 200px;
+  height: 300px;
+  background: url('/images/book-door.png') no-repeat center/cover;
+  border: 4px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+  transition: transform 1s ease-in-out;
+  position: relative;
+  cursor: pointer;
+}
+
+.book-door:hover {
+  transform: rotateY(30deg);
+}
+
+.click-hint {
+  position: absolute;
+  bottom: -40px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-family: 'Fantasy', serif;
+  font-size: 18px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

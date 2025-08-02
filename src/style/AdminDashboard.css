@@ -1,0 +1,93 @@
+
+.admin-dashboard {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f4f4f8;
+}
+
+.admin-header {
+  background-color: #7a66cc;
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.admin-body {
+  display: flex;
+  flex: 1;
+}
+
+.admin-sidebar {
+  width: 240px;
+  background-color: #a084e8;
+  color: white;
+  padding: 1.5rem 1rem;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-sidebar li {
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #7a66cc;
+  transition: background 0.3s;
+}
+
+.admin-sidebar li:hover {
+  background-color: #5e4ca8;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.admin-main h2 {
+  color: #7a66cc;
+  margin-bottom: 2rem;
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #f1edff;
+  border-left: 6px solid #7a66cc;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-title {
+  color: #7a66cc;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.card-value {
+  font-size: 2rem;
+  margin-top: 0.5rem;
+  color: #444;
+}

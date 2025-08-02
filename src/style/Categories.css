@@ -1,0 +1,67 @@
+.categories-section {
+  padding: 30px 20px 50px;  /* 🔽 reduced top padding from 50px to 30px */
+  text-align: center;
+  background-color: #fff;
+}
+
+.categories-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 60px;
+  margin-top: 0px;  /* ✅ Optional: force it to stay close to the top */
+  color: #333;
+}
+
+
+.categories-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.circle-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  transition: transform 0.3s;
+}
+
+.circle-outline {
+  width: 90px;
+  height: 90px;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  position: relative;
+  transition: border-color 0.3s ease;
+}
+
+.circle-outline:hover {
+  border-color: #8b5cf6;
+}
+
+.hover-img {
+  width: 60px;               /* ✅ smaller image */
+  height: 90px;
+  object-fit: cover;
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.circle-card-container:hover .hover-img {
+  transform: translateX(-50%) scale(1.05);
+}
+
+.category-name-label {
+  margin-top: 20px;         /* ✅ reduced from 60px */
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  text-align: center;
+}

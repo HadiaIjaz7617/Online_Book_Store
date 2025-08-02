@@ -1,0 +1,78 @@
+/* BuyNow.css */
+
+.buy-now-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  border-radius: 12px;
+  gap: 30px;
+}
+
+.buy-now-image {
+  width: 350px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.buy-now-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.buy-now-details h2 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  color: #4a148c; /* deep purple */
+}
+
+.buy-now-details p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 16px;
+}
+
+.buy-now-details label {
+  margin-top: 16px;
+  font-weight: 600;
+  color: #7b1fa2; /* purple */
+}
+
+.buy-now-details select {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.buy-now-price {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #c2185b; /* pink */
+}
+
+.confirm-buy {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #e91e63; /* pink */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.confirm-buy:hover {
+  background-color: #c2185b;
+}

@@ -1,0 +1,122 @@
+/* Header.css */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #f5f4f5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c2c2c;
+}
+
+.header-left img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.2s ease-in-out;
+}
+
+.header-nav a:hover {
+  color: #8b5cf6; /* purple hover color */
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 18px;
+  color: #555;
+}
+
+.header-right svg {
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.header-right svg:hover {
+  color: #8b5cf6;
+}
+.header-left img {
+  height: 70px; /* previously  40px */
+  width: auto;  /* maintain aspect ratio */
+  margin-right: 12px;
+  border-radius: 8px; /* optional: rounded corners */
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.header-left img:hover {
+  transform: scale(1.05); /* optional zoom effect on hover */
+}
+
+.header-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 300px;
+  margin: 0 20px;
+}
+
+.header-search input {
+  width: 100%;
+  padding: 8px 12px 8px 36px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease-in-out;
+}
+
+.header-search input:focus {
+  border-color: #8b5cf6;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  color: #888;
+  font-size: 16px;
+}
+.cart-link {
+  color: inherit;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 18px;
+}
+.cart-icon {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  padding: 2px 6px;
+}

@@ -1,0 +1,61 @@
+/* src/style/BookCard.css */
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px;
+  margin: 20px;
+  background: transparent; /* <-- Transparent background */
+  border-radius: 6px;
+  box-shadow: none; /* optional: remove shadow for clean transparent look */
+  padding: 15px;
+  transition: transform 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.book-info {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.book-price {
+  font-size: 14px;
+  color: #333;
+  margin: 5px 0;
+}
+
+.book-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 5px 0 10px 0;
+  color: #222;
+}
+
+.add-to-cart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  color: #222;
+  font-size: 14px;
+  cursor: pointer;
+  gap: 5px;
+  text-transform: uppercase;
+}
+
+.add-to-cart:hover {
+  color: #000;
+}
